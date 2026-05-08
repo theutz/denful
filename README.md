@@ -1,6 +1,6 @@
 # denful - Dendritic Nix modules, enough to fill a den.
 
-Denful provides lots of [flake.parts](https://flake.parts/) modules that you can mix in your existing [Dendritic](https://vic.github.io/dendrix/Dendritic.html) configurations.
+Denful provides lots of [flake.parts](https://flake.parts/) modules that you can mix in your existing [Dendritic](https://denful.github.io/dendrix/Dendritic.html) configurations.
 
 ## Features
 
@@ -25,7 +25,7 @@ editor-configurations like Spacemacs or plugin-bundles in other editor distribut
 This section is mostly useful for facet authors, but surely is of value for facet users.
 The following example just tries to show a facet structure and what it can do.
 
-Syntax here is that of [`flake.aspects`](https://github.com/vic/flake-aspects).
+Syntax here is that of [`flake.aspects`](https://github.com/denful/flake-aspects).
 resolved modules are be available at `flake.modules.<class>.niri`
 but people can also use `flake.aspects.niri` if desired (eg, as an aspect dependency).
 
@@ -41,7 +41,7 @@ but people can also use `flake.aspects.niri` if desired (eg, as an aspect depend
     '';
 
     # the `flake` class module contributes to your flake,
-    # for example by adding inputs or caches via `github:vic/flake-file`.
+    # for example by adding inputs or caches via `github:denful/flake-file`.
     flake = {
       flake-file.inputs.niri-flake = {
         url = lib.mkDefault "github:sodiboo/niri-flake";
